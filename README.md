@@ -15,4 +15,7 @@ openssl ts -verify -data paper.pdf -in paper.pdf.freetsa.tsr  -CAfile freetsa_ca
 ots verify paper.pdf.ots -f paper.pdf    # needs a Bitcoin node
 ```
 
+If your system no longer trusts a root certificate, use the saved `digicert_ca.pem` or `sectigo_ca.pem` as `-CAfile`.
+Do not modify the PDF in any way (annotating or re-saving it breaks the check).
+
 The proofs show only that the file existed by that time. They do not show authorship, correctness, or novelty.
