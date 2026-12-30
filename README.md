@@ -1,4 +1,6 @@
-# timestamped-papers
+# tsuzuki-papers
+
+*Tsuzuki* (続き) is Japanese for "what comes next": these papers are here for the next reader to continue.
 
 Papers (PDF only) with proofs that each file existed at a given time:
 RFC 3161 tokens from three time-stamping authorities, and an OpenTimestamps proof anchored in Bitcoin.
